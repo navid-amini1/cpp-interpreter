@@ -1,0 +1,15 @@
+def make_values():
+    values = [10, 20]
+    return values
+
+def word():
+    return "hello"
+
+print make_values()[1]
+print word()[0]
+a = make_values()
+b = make_values()
+append(a, 30)
+print a
+print b
+make_values()

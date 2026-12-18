@@ -1,0 +1,7 @@
+print [1, 2.5, 3]
+print [True, False]
+print ["red", "blue"]
+print []
+print [1.0, 25.0, 0.1]
+print ["", "two words"]
+print [-3, 7 // 2, 2 * 3]

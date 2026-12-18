@@ -1,0 +1,10 @@
+def collect(n, numbers):
+    if n == 0:
+        return numbers
+    append(numbers, n)
+    return collect(n - 1, numbers)
+
+a = []
+b = collect(4, a)
+append(b, 0)
+print a

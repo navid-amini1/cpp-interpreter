@@ -1,0 +1,15 @@
+print [1, 2] == [1, 2]
+print [1, 2] == [1.0, 2.0]
+print [1, 2] != [2, 1]
+print [1, 2] == [1, 2, 3]
+print [1] == ["1"]
+print ["a"] == ["a"]
+print [True] == [1]
+print [] == []
+words = split("")
+print words == []
+numbers = [5]
+x = pop(numbers)
+print numbers == words
+print [1] == 1
+print [1] != "x"

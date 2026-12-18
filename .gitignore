@@ -1,0 +1,7 @@
+*.o
+*.x
+/build/
+/cmake-build-*/
+/ExprInter
+.DS_Store
+__pycache__/

@@ -1,0 +1,9 @@
+a = [1, 2]
+b = a
+b[0] = 99
+print a[0]
+append(a, 3)
+print b
+print pop(b)
+print a
+print a == b

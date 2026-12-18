@@ -1,0 +1,7 @@
+a = 3
+b = 4.5
+c = "x"
+print a * 2 + b
+print c + str(a + 1)
+print (a + 1) * (a - 1) == 8
+print b > a

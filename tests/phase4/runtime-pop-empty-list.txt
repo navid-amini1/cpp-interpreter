@@ -1,0 +1,3 @@
+values = [1]
+print pop(values)
+print pop(values)

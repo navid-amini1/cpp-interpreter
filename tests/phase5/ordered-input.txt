@@ -1,0 +1,4 @@
+def difference(a, b):
+    return a - b
+
+print difference(int(input()), int(input()))

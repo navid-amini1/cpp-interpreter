@@ -1,0 +1,4 @@
+values = [1, 2]
+x = pop(values)
+x = pop(values)
+append(values, "text")

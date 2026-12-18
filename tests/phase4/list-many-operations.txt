@@ -1,0 +1,15 @@
+values = []
+for i in range(300):
+    append(values, i)
+aliases = values
+total = 0
+while len(values) > 0:
+    total = total + pop(aliases)
+print total
+words = []
+for i in range(200):
+    copy = words
+    append(copy, str(i))
+    words = copy
+print len(words)
+print words[199]

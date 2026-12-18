@@ -1,0 +1,11 @@
+total = 0
+text = ""
+for i in range(200):
+    for j in range(50):
+        value = i * j
+        value = value / 2
+        value = str(value)
+        text = "last " + value
+        total = total + j
+print total
+print text

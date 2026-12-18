@@ -1,0 +1,6 @@
+def mark(n):
+    print n
+    return [n]
+def take(a, b, c):
+    return a
+take(mark(1), 1 / 0, mark(3))

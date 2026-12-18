@@ -1,0 +1,7 @@
+a = 1071
+b = 462
+for step in range(3):
+    remainder = a % b
+    a = b
+    b = remainder
+print a

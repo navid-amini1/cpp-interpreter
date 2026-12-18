@@ -1,0 +1,17 @@
+a = 3
+b = 8
+if a < 5:
+    if b < 5:
+        print "both small"
+    else:
+        print "a small, b big"
+else:
+    if b < 5:
+        print "a big, b small"
+    else:
+        print "both big"
+if a > 5:
+    print "skip"
+elif b > 5:
+    if a == 3:
+        print "nested in elif"

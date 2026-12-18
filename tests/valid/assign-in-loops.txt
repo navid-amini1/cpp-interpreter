@@ -1,0 +1,9 @@
+total = 0
+for i in range(5):
+    total = total + i
+    label = "i=" + str(i)
+print total
+print label
+for i in range(3):
+    value = i * 0.5
+    print value

@@ -1,0 +1,12 @@
+i = 10
+while i < 3:
+    print "never"
+    i = i + 1
+i = 0
+while i < 1:
+    print "once"
+    i = i + 1
+i = 0
+while i < 4:
+    print i
+    i = i + 1

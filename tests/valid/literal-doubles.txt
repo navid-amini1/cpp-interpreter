@@ -1,0 +1,6 @@
+print 0.5
+print 3.14
+print 25.0
+print 1.2500
+print 0.0001
+print 100.25

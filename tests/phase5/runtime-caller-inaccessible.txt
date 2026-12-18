@@ -1,0 +1,6 @@
+def outer():
+    x = 8
+    return inner()
+def inner():
+    return x
+outer()

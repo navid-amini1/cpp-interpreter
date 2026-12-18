@@ -1,0 +1,8 @@
+print float("42")
+print float("42.5")
+print float("-0.25")
+print float("+3.0")
+print float(7)
+print float(2.5)
+print float("007.50")
+print float("1") / 3

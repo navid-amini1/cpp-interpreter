@@ -1,0 +1,7 @@
+values = []
+append(values, 3)
+append(values, 1.5)
+print values
+names = []
+append(names, "Ada")
+print names

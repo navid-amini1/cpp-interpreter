@@ -1,0 +1,8 @@
+count = 7
+ratio = 2.5
+ready = True
+course = "CS 460"
+print count
+print ratio
+print ready
+print course

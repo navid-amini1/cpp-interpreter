@@ -1,0 +1,9 @@
+x = 2
+if x > 3:
+    print "big"
+else:
+    print "small"
+if x == 2:
+    print "two"
+else:
+    print "not two"

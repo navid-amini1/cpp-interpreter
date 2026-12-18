@@ -1,0 +1,6 @@
+def mark(n):
+    print n
+    return [n]
+def pair(a, b):
+    return b
+pair(mark(1))

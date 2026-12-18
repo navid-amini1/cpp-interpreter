@@ -1,0 +1,9 @@
+x = 1
+x = x + 1
+x = x * 10
+x = x - 5
+print x
+s = "ab"
+s = s + s
+s = s + s
+print s

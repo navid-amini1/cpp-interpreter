@@ -1,0 +1,12 @@
+def find(values, target):
+    for i in range(len(values)):
+        j = 0
+        while j < 2:
+            if values[i] + j == target:
+                return i
+                print 999
+            j = j + 1
+    return -1
+
+print find([4, 8, 12], 9)
+print find([4, 8, 12], 7)

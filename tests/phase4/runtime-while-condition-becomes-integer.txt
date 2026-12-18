@@ -1,0 +1,7 @@
+x = True
+count = 0
+while x:
+    count = count + 1
+    print count
+    if count == 2:
+        x = 0

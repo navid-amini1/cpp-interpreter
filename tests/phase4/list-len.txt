@@ -1,0 +1,9 @@
+print len([])
+print len([1, 2, 3])
+values = []
+for i in range(5):
+    append(values, i)
+print len(values)
+for i in range(len(values)):
+    values[i] = values[i] * values[i]
+print values

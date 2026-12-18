@@ -1,0 +1,10 @@
+print 1.2500
+print 25.0
+print 1.0 / 3
+print 2.0 / 3
+print 123456.0
+print 1234567.0
+print 1000000.0
+print 0.00001
+print 3.14159265
+print -0.0

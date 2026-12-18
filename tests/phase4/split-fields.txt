@@ -1,0 +1,10 @@
+fields = split("Ada   Lovelace  36")
+print fields[0]
+print fields[1]
+print int(fields[2])
+print len(fields)
+print split("")
+print split("     ")
+print split("  one  ")
+print split("a b  c")
+print len(split(""))

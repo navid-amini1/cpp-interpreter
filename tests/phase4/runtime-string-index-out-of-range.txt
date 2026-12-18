@@ -1,0 +1,2 @@
+word = "parser"
+print word[6]

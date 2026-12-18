@@ -1,0 +1,4 @@
+def mark(n):
+    print n
+    return [n]
+unknown(mark(1))

@@ -1,0 +1,10 @@
+
+ 	
+Ab9	=	5
+
+print	Ab9
+for i in range(1):
+
+ print i
+ 	
+

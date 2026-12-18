@@ -1,0 +1,6 @@
+total = 0
+for i in range(4):
+    square = i * i
+    total = total + square
+    print square
+print total

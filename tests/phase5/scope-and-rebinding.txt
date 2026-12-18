@@ -1,0 +1,13 @@
+def change(x):
+    y = x
+    y = y + 2
+    y = y * 3
+    x = y - 1
+    return x
+
+x = 10
+y = 80
+print change(x)
+print change(1)
+print x
+print y

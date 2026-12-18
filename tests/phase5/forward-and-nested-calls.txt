@@ -1,0 +1,14 @@
+def answer():
+    return double(21)
+
+def double(x):
+    return x * 2
+
+def combine(a, b, c):
+    return a + b * c
+
+answer = answer()
+print answer
+print 1 + combine(double(2), 3, 4)
+print double(21) == answer()
+print combine(1, 2, 3) < double(4)

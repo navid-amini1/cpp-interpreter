@@ -1,0 +1,4 @@
+print True
+print False
+flag = False
+print flag

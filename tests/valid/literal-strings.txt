@@ -1,0 +1,7 @@
+print "hello"
+print 'hello'
+print ""
+print "x" + '' + "y"
+print "three words here"
+print "don't"
+print 'The title is "Interpreter Design"'

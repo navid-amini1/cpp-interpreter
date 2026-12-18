@@ -1,0 +1,12 @@
+i = 0
+while i < 3:
+    line = ""
+    for j in range(i + 1):
+        line = line + "*"
+    print line
+    i = i + 1
+for a in range(2):
+    b = 0
+    while b < 2:
+        print str(a) + str(b)
+        b = b + 1

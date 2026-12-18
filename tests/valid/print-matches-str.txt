@@ -1,0 +1,6 @@
+x = 1.0 / 3
+print x
+print str(x)
+print str(x) == "0.333333"
+print str(25.0) == "25"
+print str(True) == "True"

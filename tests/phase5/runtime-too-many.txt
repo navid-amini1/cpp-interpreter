@@ -1,0 +1,6 @@
+def mark(n):
+    print n
+    return [n]
+def f(x):
+    return x
+f(mark(1), mark(2))

@@ -1,0 +1,7 @@
+def show(n):
+    print n
+    return [n]
+    print missing
+
+show(5)
+print 6

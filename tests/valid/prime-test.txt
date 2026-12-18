@@ -1,0 +1,5 @@
+n = 29
+product = 1
+for divisor in range(2, n):
+    product = product * (n % divisor) % 1000003
+print product != 0

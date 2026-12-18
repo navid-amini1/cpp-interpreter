@@ -1,0 +1,9 @@
+x = 5
+
+    
+for i in range(2):
+
+    print x + i
+  
+    print 0
+print x

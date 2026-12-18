@@ -1,0 +1,21 @@
+untyped = []
+numbers = [1]
+flags = [True]
+words = ["x"]
+x = pop(numbers)
+x = pop(flags)
+x = pop(words)
+print untyped
+print numbers
+print flags
+print words
+print untyped == numbers
+print flags == words
+append(untyped, "anything works first")
+append(numbers, 2.5)
+append(flags, False)
+append(words, "y")
+print untyped
+print numbers
+print flags
+print words

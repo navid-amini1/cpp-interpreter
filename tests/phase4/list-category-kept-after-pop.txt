@@ -1,0 +1,7 @@
+values = [1, 2]
+x = pop(values)
+x = pop(values)
+print values
+print len(values)
+append(values, 9.5)
+print values

@@ -1,0 +1,3 @@
+word = "go"
+while word:
+    print "never"

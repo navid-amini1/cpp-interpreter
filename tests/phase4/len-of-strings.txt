@@ -1,0 +1,6 @@
+print len("hello")
+print len("")
+print len("a b c")
+word = "parser"
+print len(word) * 2
+print len(str(12345))

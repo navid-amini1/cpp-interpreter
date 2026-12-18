@@ -1,0 +1,12 @@
+stack = []
+for i in range(4):
+    append(stack, i * 10)
+print stack
+print pop(stack)
+print pop(stack)
+print stack
+append(stack, 99)
+print stack
+last = pop(stack)
+print last + 1
+print len(stack)

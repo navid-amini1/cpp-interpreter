@@ -1,0 +1,4 @@
+def f():
+    return x
+x = 8
+print f()

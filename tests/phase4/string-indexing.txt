@@ -1,0 +1,14 @@
+word = "parser"
+print word[0]
+print word[5]
+print word[1 + 1]
+letter = word[3]
+print letter + letter
+print "abc"[2]
+print len(word[0])
+i = 0
+reversed = ""
+while i < len(word):
+    reversed = word[i] + reversed
+    i = i + 1
+print reversed

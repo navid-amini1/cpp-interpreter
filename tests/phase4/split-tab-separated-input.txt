@@ -1,0 +1,3 @@
+fields = split(input())
+print fields
+print len(fields)

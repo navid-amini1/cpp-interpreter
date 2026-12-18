@@ -1,0 +1,6 @@
+values = [1, 2.5, 3]
+words = ["red", "blue"]
+print str(values)
+print "list: " + str(words)
+print str([True]) == "[True]"
+print str([]) + str(split(""))

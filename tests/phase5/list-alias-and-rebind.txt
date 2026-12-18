@@ -1,0 +1,15 @@
+def update(a, b):
+    a[0] = 9
+    append(b, 7)
+    print a
+    print pop(a)
+    a = [100]
+    print a
+    return b
+
+numbers = [1, 2]
+alias = update(numbers, numbers)
+append(alias, 3)
+print numbers
+update(numbers, alias)
+print alias

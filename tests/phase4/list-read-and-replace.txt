@@ -1,0 +1,14 @@
+values = [10, 20, 30]
+print values[1]
+values[1] = 25
+print values
+values[0] = values[0] + values[2]
+print values[0]
+values[2] = 0.5
+print values
+words = ["a", "b"]
+words[1] = "z"
+print words
+flags = [False]
+flags[0] = 1 < 2
+print flags

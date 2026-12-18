@@ -1,0 +1,5 @@
+words = split("")
+print words
+append(words, "fine")
+print words
+append(words, 5)

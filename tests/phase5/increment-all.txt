@@ -1,0 +1,15 @@
+def maximum(a, b):
+    if a >= b:
+        return a
+    return b
+
+def increment_all(values):
+    i = 0
+    while i < len(values):
+        values[i] = values[i] + 1
+        i = i + 1
+    return len(values)
+
+numbers = [2, 4, 6]
+increment_all(numbers)
+print maximum(numbers[0], numbers[2])

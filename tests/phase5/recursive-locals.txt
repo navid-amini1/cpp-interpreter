@@ -1,0 +1,8 @@
+def factorial(n):
+    if n == 0:
+        return 1
+    factor = n
+    smaller = factorial(n - 1)
+    return factor * smaller
+
+print factorial(6)

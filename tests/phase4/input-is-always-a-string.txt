@@ -1,0 +1,4 @@
+line = input()
+print line == "42"
+print line == 42
+print int(line) + 1

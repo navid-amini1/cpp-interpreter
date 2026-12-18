@@ -1,0 +1,5 @@
+print "CS " + "460"
+print "" + "x"
+s = "ab"
+print s + s + "c"
+print "a" + " " + "b"

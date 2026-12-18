@@ -1,0 +1,6 @@
+limit = 4
+for i in range(0, limit, 2):
+    print i
+    limit = limit - 1
+print i
+print limit

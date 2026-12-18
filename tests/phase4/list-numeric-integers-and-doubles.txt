@@ -1,0 +1,10 @@
+values = [1, 2.5, 3]
+print values
+print values[0] + values[2]
+print values[0] / 2
+print values[1] * 2
+print values[0] // 1
+append(values, 4)
+append(values, 0.125)
+print values
+print len(values)

@@ -1,0 +1,5 @@
+def fail(n, a):
+    if n == 0:
+        return pop(a)
+    return n + fail(n - 1, a)
+print fail(6, [])

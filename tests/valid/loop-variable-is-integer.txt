@@ -1,0 +1,5 @@
+for i in range(3):
+    print i + 0.5
+    i = "changed"
+    print i
+print i

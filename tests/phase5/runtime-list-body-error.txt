@@ -1,0 +1,6 @@
+def bad(a):
+    b = a
+    append(b, "oops")
+    return b
+x = [3]
+bad(x)

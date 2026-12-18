@@ -1,0 +1,7 @@
+print str(42)
+print str(-7)
+print str(2.5)
+print str(True)
+print str(False)
+print str("hello")
+print str(0.1 + 0.2)

@@ -1,0 +1,2 @@
+my_value = 7
+print my_value

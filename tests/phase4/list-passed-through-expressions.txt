@@ -1,0 +1,5 @@
+print [4, 5, 6][1]
+print len([1, 2, 3])
+print split("a b c")[2]
+print pop([7, 8, 9])
+print len(split("one two"))

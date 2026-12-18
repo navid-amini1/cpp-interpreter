@@ -1,0 +1,7 @@
+first = []
+second = first
+append(first, "x")
+append(second, "y")
+print pop(first)
+print second
+print len(first)

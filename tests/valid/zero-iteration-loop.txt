@@ -1,0 +1,4 @@
+value = 27
+for i in range(5, 5):
+    value = 999
+print value

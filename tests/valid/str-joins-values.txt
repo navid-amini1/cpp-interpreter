@@ -1,0 +1,5 @@
+count = 12
+print "count = " + str(count)
+print "ratio: " + str(1 / 4)
+print "flag=" + str(3 > 2)
+print "nested: " + str("x" + str(1))

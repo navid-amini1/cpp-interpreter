@@ -1,0 +1,12 @@
+x = 5
+if x < 3:
+    print "small"
+elif x < 10:
+    print "medium"
+elif missing > 0:
+    print "never"
+elif 1 / 0 > 1:
+    print "never"
+else:
+    print "large"
+print "missing and 1 / 0 were never evaluated"

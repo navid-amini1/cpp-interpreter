@@ -1,0 +1,9 @@
+values = [1, 2]
+x = values[0]
+values[0] = 100
+print x
+print values[0]
+y = pop(values)
+append(values, 5)
+print y
+print values
